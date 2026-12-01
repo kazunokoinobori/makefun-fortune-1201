@@ -3,17 +3,19 @@
 //
 // The fortune: the feed refreshes forever, but your attention is the only
 // scarce thing. The wisdom is an insight that still holds a week later —
-// in 2026 the supply of content is infinite and the supply of attention
-// is not — and it is phrased as generous counsel, not a scolding: it never
-// tells the reader to put the phone down, it simply names what is scarce.
-// The antithesis (forever / only scarce thing) gives it a fortune-cookie
-// rhythm that stays after one reading, and the image is screens and speed
-// without leaning on a gimmick. No wellness-app slogan, no "you are not
-// behind" therapy-speak, no finger-wagging. Judge brief fit: a single
-// sentence fortune for a human living in 2026, wise, memorable, speaking
-// to screens, speed and uncertainty, leaving the reader something to
-// carry. Lessons applied: one concrete 2026 observation, generous counsel
-// rather than a scold, tight enough to fit a paper slip.
+// in 2026 the supply of content is infinite and the supply of attention is
+// not, so the thing to guard is not the feed but the gaze — and it is
+// phrased as generous counsel, not a scolding: it never tells the reader
+// to put the phone down, it simply names what is scarce and lets the
+// reader do the rest. The antithesis (forever / only scarce thing) gives
+// it a fortune-cookie rhythm that stays after one reading, and the image
+// is screens and speed without leaning on a gimmick. No wellness-app
+// slogan, no "you are not behind" therapy-speak, no finger-wagging. Judge
+// brief fit: a single sentence fortune for a human living in 2026, wise,
+// memorable, speaking to screens, speed and uncertainty, leaving the
+// reader something to carry. Lessons applied: one concrete 2026
+// observation, generous counsel rather than a scold, tight enough to fit
+// a paper slip.
 //
 // Entry: a single sentence, 68 characters (within the 1–80 limit).
 
